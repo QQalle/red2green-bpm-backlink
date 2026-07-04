@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Temporary public page for the Red2Green iOS running app and its GetSongBPM API backlink.">
+    <title>Red2Green</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --black: #000;
+        --white: #fff;
+        --red: #ff0000;
+        --green: #00ff00;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: var(--white);
+        color: var(--black);
+        font-family: Helvetica, Arial, sans-serif;
+        line-height: 1.25;
+      }
+
+      main {
+        display: grid;
+        min-height: 100vh;
+        grid-template-rows: auto 1fr auto;
+        border: 12px solid var(--black);
+      }
+
+      header,
+      section,
+      footer {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        gap: 0;
+      }
+
+      header {
+        border-bottom: 6px solid var(--black);
+      }
+
+      .brand {
+        grid-column: 1 / span 8;
+        padding: 18px 20px;
+        font-size: clamp(34px, 9vw, 112px);
+        font-weight: 800;
+        letter-spacing: 0;
+        text-transform: uppercase;
+      }
+
+      .signal {
+        min-height: 84px;
+        border-left: 6px solid var(--black);
+      }
+
+      .signal.red {
+        grid-column: 9 / span 2;
+        background: var(--red);
+      }
+
+      .signal.green {
+        grid-column: 11 / span 2;
+        background: var(--green);
+      }
+
+      .copy {
+        grid-column: 1 / span 7;
+        padding: 28px 20px 54px;
+        border-right: 6px solid var(--black);
+      }
+
+      .meta {
+        grid-column: 8 / span 5;
+        display: grid;
+        grid-template-rows: repeat(4, minmax(86px, auto));
+      }
+
+      h1 {
+        margin: 0 0 28px;
+        max-width: 780px;
+        font-size: clamp(38px, 6vw, 92px);
+        line-height: 0.95;
+        letter-spacing: 0;
+      }
+
+      p {
+        max-width: 650px;
+        margin: 0 0 22px;
+        font-size: clamp(18px, 2vw, 28px);
+      }
+
+      a {
+        color: var(--black);
+        font-weight: 800;
+        text-decoration-thickness: 0.12em;
+        text-underline-offset: 0.14em;
+      }
+
+      .row {
+        display: grid;
+        align-content: space-between;
+        padding: 16px 18px;
+        border-bottom: 6px solid var(--black);
+      }
+
+      .row:last-child {
+        border-bottom: 0;
+      }
+
+      .label {
+        margin-bottom: 22px;
+        font-size: 13px;
+        font-weight: 800;
+        text-transform: uppercase;
+      }
+
+      .value {
+        overflow-wrap: anywhere;
+        font-size: clamp(20px, 2.7vw, 36px);
+        font-weight: 800;
+      }
+
+      footer {
+        border-top: 6px solid var(--black);
+      }
+
+      footer p {
+        grid-column: 1 / span 12;
+        max-width: none;
+        margin: 0;
+        padding: 16px 20px;
+        font-size: 15px;
+        font-weight: 800;
+        text-transform: uppercase;
+      }
+
+      @media (max-width: 760px) {
+        main {
+          border-width: 8px;
+        }
+
+        header,
+        section,
+        footer {
+          grid-template-columns: repeat(6, 1fr);
+        }
+
+        .brand {
+          grid-column: 1 / span 6;
+          border-bottom: 6px solid var(--black);
+        }
+
+        .signal.red {
+          grid-column: 1 / span 3;
+          border-left: 0;
+        }
+
+        .signal.green {
+          grid-column: 4 / span 3;
+        }
+
+        .copy,
+        .meta {
+          grid-column: 1 / span 6;
+        }
+
+        .copy {
+          border-right: 0;
+          border-bottom: 6px solid var(--black);
+        }
+
+        footer p {
+          grid-column: 1 / span 6;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="brand">Red2Green</div>
+        <div class="signal red" aria-hidden="true"></div>
+        <div class="signal green" aria-hidden="true"></div>
+      </header>
+
+      <section aria-label="Application information">
+        <div class="copy">
+          <h1>Running data. Clean pace. Better rhythm.</h1>
+          <p>
+            Red2Green is an iOS running app focused on distance, pace, time,
+            heart rate, cadence, route maps, and music tempo context during a run.
+          </p>
+          <p>
+            Song tempo lookup is supported by
+            <a href="https://getsongbpm.com/" rel="nofollow">GetSongBPM.com</a>.
+          </p>
+        </div>
+
+        <div class="meta">
+          <div class="row">
+            <div class="label">Platform</div>
+            <div class="value">iOS</div>
+          </div>
+          <div class="row">
+            <div class="label">App Identifier</div>
+            <div class="value">ios-app://com.calle.red2green</div>
+          </div>
+          <div class="row">
+            <div class="label">Status</div>
+            <div class="value">Private MVP</div>
+          </div>
+          <div class="row">
+            <div class="label">API Attribution</div>
+            <div class="value">
+              <a href="https://getsongbpm.com/" rel="nofollow">GetSongBPM</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <p>Temporary public app information page for API access verification.</p>
+      </footer>
+    </main>
+  </body>
+</html>
